@@ -1,8 +1,8 @@
 const root = document.body.dataset.root || "";
 const current = document.body.dataset.page || "home";
 const pages = [
-  ["home", "Home", ""], ["news", "News", "news/"], ["seminar", "Seminar", "seminar/"],
-  ["teaching", "Teaching", "teaching/"], ["research", "Research", "research/"]
+  ["home", "Home", ""], ["news", "News", "news/"],
+  ["research", "Research", "research/"]
 ];
 
 const nav = pages.map(([id, label, href]) =>
