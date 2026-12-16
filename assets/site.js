@@ -13,7 +13,7 @@ document.querySelector("[data-site-header]").innerHTML = `
   <div class="topbar">
     <a class="brand" href="${root}" aria-label="Optimization and Decision Sciences, home">
       <span class="brand-mark">M<span>O</span></span>
-      <span><strong>Mathematical Optimization</strong><small>Vienna University Economics and Business (WU Wien) </small></span>
+      <span><strong>Optimization and Decision Sciences</strong><small>Vienna University Economics and Business (WU Wien) </small></span>
     </a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" aria-label="Main navigation">${nav}</nav>
